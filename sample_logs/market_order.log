@@ -1,0 +1,3 @@
+2026-05-08 10:12:01 | INFO | Order Request | Symbol=BTCUSDT | Side=BUY | Type=MARKET | Quantity=0.001 | Price=None
+
+2026-05-08 10:12:03 | INFO | API Response | {'orderId': 123456789, 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '64000.00'}

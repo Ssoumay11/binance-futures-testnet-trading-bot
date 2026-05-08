@@ -1,0 +1,3 @@
+2026-05-08 10:20:11 | INFO | Order Request | Symbol=BTCUSDT | Side=SELL | Type=LIMIT | Quantity=0.001 | Price=70000
+
+2026-05-08 10:20:13 | INFO | API Response | {'orderId': 987654321, 'status': 'NEW', 'executedQty': '0', 'avgPrice': '0'}
